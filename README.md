@@ -71,8 +71,8 @@ Precisão, recall e F1-score com média macro.
 |---|---|---|---|---|
 | **EfficientNetB0** + fine-tuning | **95,12%** | 0,9540 | 0,9513 | 0,9502 |
 | Gabor + GLCM + Wavelet + **SVM (RBF)** | **89,38%** | 0,9003 | 0,8938 | 0,8906 |
-| Gabor + GLCM + Wavelet + **HistGradientBoosting** | **88,12%** | 0,8870 | 0,8812 | 0,8770 |
-| Gabor + GLCM + Wavelet + **Random Forest** | **83,69%** | 0,8424 | 0,8369 | 0,8311 |
+| Gabor + GLCM + Wavelet + **HistGradientBoosting** | **88,19%** | 0,8879 | 0,8819 | 0,8775 |
+| Gabor + GLCM + Wavelet + **Random Forest** | **83,44%** | 0,8378 | 0,8344 | 0,8285 |
 
 As matrizes de confusão, os relatórios por classe e as curvas de treinamento estão nos notebooks e na pasta `resultados/`.
 
