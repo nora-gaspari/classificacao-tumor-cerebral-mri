@@ -1,0 +1,11 @@
+tensorflow==2.21.0
+scikit-learn==1.9.1
+scikit-image==0.26.0
+opencv-python-headless==5.1.0.95
+PyWavelets==1.10.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.1
+matplotlib==3.11.2
+kagglehub==1.0.3
+jupyter==1.1.1
