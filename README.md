@@ -11,7 +11,7 @@ Projeto Final da disciplina **Processamento de Imagens**.
 | Item | Link |
 |---|---|
 | Repositório (código, sem o dataset) | https://github.com/nora-gaspari/classificacao-tumor-cerebral-mri |
-| Vídeo de apresentação | LINK_DO_VIDEO |
+| Vídeo de apresentação | https://drive.google.com/file/d/13PlJznEpzSkp714UbP15CObzTvhszTE3/view?usp=drive_link |
 | Dataset | [Brain Tumor MRI Dataset - Kaggle](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) |
 
 ## Descrição
